@@ -2,6 +2,7 @@ import { useState } from 'react'
 import './App.css'
 import 'bootstrap/dist/css/bootstrap.css'
 
+//handle submit nie dziala, jakies bledy
 function handleSubmit(e) {
   e.preventDefault();
 
